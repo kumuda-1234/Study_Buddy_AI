@@ -1,0 +1,78 @@
+{
+  "name": "Student",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "education_level": {
+      "type": "string"
+    },
+    "board_stream": {
+      "type": "string"
+    },
+    "course": {
+      "type": "string"
+    },
+    "current_topic_index": {
+      "type": "number",
+      "default": 0
+    },
+    "completed_topics": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "weak_areas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "badges": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "total_quizzes": {
+      "type": "number",
+      "default": 0
+    },
+    "passed_quizzes": {
+      "type": "number",
+      "default": 0
+    },
+    "study_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "last_active": {
+      "type": "string"
+    },
+    "xp_points": {
+      "type": "number",
+      "default": 0
+    },
+    "level": {
+      "type": "number",
+      "default": 1
+    },
+    "weekly_quizzes": {
+      "type": "number",
+      "default": 0
+    },
+    "weekly_accuracy": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "name",
+    "email"
+  ]
+}

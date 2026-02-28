@@ -1,0 +1,41 @@
+{
+  "name": "QuizAttempt",
+  "type": "object",
+  "properties": {
+    "student_email": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "education_level": {
+      "type": "string"
+    },
+    "score": {
+      "type": "number"
+    },
+    "total_questions": {
+      "type": "number"
+    },
+    "passed": {
+      "type": "boolean"
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "answers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "student_email",
+    "topic",
+    "score"
+  ]
+}
